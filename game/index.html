@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROOTCRAFT — grow real words from one root</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #efe6cc; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  /* The canvas keeps its 16:9 frame and shrinks to fit a short window, so
+     the whole game is always visible with no scrolling. */
+  canvas { width: min(1280px, 100vw, 177.78vh); height: auto; display: block; background: #f7f0dc; }
+</style>
+</head>
+<body>
+<noscript><p style="font: 20px sans-serif; text-align: center; padding: 40px;">ROOTCRAFT needs JavaScript to play.</p></noscript>
+<canvas id="game" width="1280" height="720"></canvas>
+<script src="src/random.js"></script>
+<script src="src/roundTable.js"></script>
+<script src="src/rootTree.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/grow.js"></script>
+<script src="src/scoring.js"></script>
+<script src="src/scoreboard.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shotStaging.js"></script>
+<script src="src/main.js"></script>
+<script>
+  createGame(document.getElementById('game'));
+</script>
+</body>
+</html>
